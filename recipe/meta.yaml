@@ -3,7 +3,7 @@
 
 package:
   name: r-noncompart
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e79fb26f7b44b65fc64e81c00ad74b19d478bbff15f786ba64839d671e676fb6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
